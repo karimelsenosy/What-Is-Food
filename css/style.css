@@ -1,0 +1,128 @@
+span.color-rosasy {
+  color: #6a7282;
+}
+.btn-orange {
+  background-color: #fe4525 !important;
+}
+.color-white {
+  color: #fff !important;
+}
+.w-35 {
+  width: 35px;
+  height: 35px;
+}
+.bd {
+  border: #fe4525 solid 2px;
+}
+.hv {
+  transition: all 0.2s;
+}
+.hv:hover {
+  color: #fe4525;
+}
+.bg-kaster {
+  background-color: #fffbea !important;
+
+}
+.bord {
+  position: absolute;
+  bottom: 5px;
+
+  border: #fff solid none;
+  background-color: #fff !important;
+  margin: 0 50px;
+  padding: 20px;
+  border-radius: 25px;
+}
+.bg-orange {
+  color: #fe4525;
+}
+.bg-reds {
+  color: #fb2c36;
+}
+
+.tbord {
+  position: absolute;
+  top: 20px;
+  left: -5px;
+
+  border: #fff solid none;
+  background-color: #fff !important;
+  margin: 0 30px;
+  padding: 10px;
+  border-radius: 25px;
+}
+
+.bordm {
+  border-bottom: #ffedd4 solid 2px;
+}
+
+
+.card{
+  border: #ffedd4 solid 2px !important;
+}
+.custom-tabs { border-bottom: 1px solid #dee2e6; margin-bottom: 1.5rem; }
+  .custom-tabs .nav-link { color: #6c757d; border: none; border-bottom: 2px solid transparent; font-weight: 600; padding-bottom: 0.5rem; }
+  .custom-tabs .nav-link:hover { color: #495057; }
+  .custom-tabs .nav-link.active { color: #ea580c !important; border-bottom: 2px solid #ea580c; background: transparent; }
+  .custom-tabs svg { width: 1em; height: 1em; }
+  .bddd{
+    border: solid 2px none;
+    border-radius: 25px;
+    padding: 2px 10px;
+    
+    
+   }
+  .bdb{
+background-color: #DBEAFE !important;
+  }
+  .bdg{
+background-color: #DBFCE7 !important;
+  }
+  
+  .bdo{
+background-color: #FFEDD4 !important;
+  }
+  .bdw{
+background-color: #FEF9C2 !important;
+  }
+  .bdrr{
+background-color: #FFE2E2 !important;
+  }
+  .bdgr{
+background-color: #FCE7F3 !important;
+  }
+  
+   .bddg{
+    border: solid 2px none;
+    border-radius: 25px;
+    
+  
+    
+   }
+   .w-45{
+width: 100%;
+max-width: 45%;
+   }
+   .bdc{
+    border-radius: 15px;
+   }
+   .bdv{
+      border: solid 2px none;
+    border-radius: 25px;
+    padding: 20px 15px;
+    
+   }
+   
+   .bgr{
+background-color: #F9FAFB !important;
+  }
+  .tip-card {
+    background-color: #fffbeb; 
+    border-left: 4px solid #fbbf24;
+  }
+  .tip-icon {
+    color: #d97706; 
+    font-size: 1.25rem; 
+  }
+  
